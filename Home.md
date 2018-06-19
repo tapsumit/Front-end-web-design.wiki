@@ -2,11 +2,11 @@
 ***
 
 
-•	## **Target Audience:**
-	Those who are interested in designing the website from scratch.  
+	## Target Audience:
+	**Those who are interested in designing the website from scratch. ** 
 
-•	## **Prerequisites:**
-	Basics of HTML5, CSS3, CSS-Grid and CSS-Flexbox 
+	## Prerequisites:
+	**Basics of HTML5, CSS3, CSS-Grid and CSS-Flexbox **
 
-•	## **What will you learn from this project:**
-	This project will help you create responsive web-lay# out from scratch.
+	## What will you learn from this project:
+	**This project will help you create responsive web-lay# out from scratch.**
